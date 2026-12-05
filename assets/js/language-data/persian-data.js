@@ -80,6 +80,13 @@ const persianResources = {
                         level: "All levels",
                         features: ["World's most prestigious institute", "Online courses since 2019", "Cultural programs included", "Official certification"],
                         free: true
+                    },
+                    {
+                        name: "Finglish",
+                        url: "https://learnfinglish.com/",
+                        level: "Beginner",
+                        features: ["Spoken Persian in English letters", "Native audio on every word", "Module 1 free with no signup, then paid", "Free translator, text to speech and phrasebook"],
+                        free: true
                     }
                 ]
             },
