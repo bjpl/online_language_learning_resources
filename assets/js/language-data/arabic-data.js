@@ -298,6 +298,27 @@ const arabicResources = {
                         level: "Technical users",
                         features: ["Open source text recognition", "95% accuracy", "Supports 29 Arabic letters"],
                         free: true
+                    },
+                    {
+                        name: "ArabicTyper",
+                        url: "https://www.arabictyper.com/",
+                        level: "Beginner+",
+                        features: ["Typing practice on real words with diacritics", "Audio on every word", "On-screen Arabic keyboard", "Free in the browser, no account"],
+                        free: true
+                    },
+                    {
+                        name: "Tfaddalu",
+                        url: "https://tfaddalu.com/",
+                        level: "A1-A2",
+                        features: ["Palestinian Arabic", "iOS/Android apps", "Arabic script and Latin letters", "First lesson free, then a subscription", "Free web dictionary"],
+                        free: true
+                    },
+                    {
+                        name: "Bel Masri",
+                        url: "https://belmasri.com/",
+                        level: "Beginner+",
+                        features: ["Egyptian Arabic (Cairo)", "iOS/Android apps", "Audio on every word", "Free to try, then a paid plan", "Free grammar pages"],
+                        free: true
                     }
                 ]
             },

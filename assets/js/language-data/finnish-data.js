@@ -160,6 +160,13 @@ const finnishResources = {
                             level: "A2-C2",
                             free: true,
                             features: ["Karaoke mode", "Multiple difficulties", "100% free", "Popular songs"]
+                        },
+                    {
+                            name: "Suomeks",
+                            url: "https://suomeks.com/",
+                            level: "A1-B1",
+                            free: true,
+                            features: ["Spoken Finnish first", "Written form under every line", "iOS/Android apps", "Free to start, then a subscription"]
                         }
 
 
