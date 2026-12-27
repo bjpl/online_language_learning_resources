@@ -331,6 +331,13 @@ const frenchResources = {
                         level: "All levels",
                         features: ["Verb conjugation practice", "Free basic (2 tenses)", "Personalized quizzes", "iOS/Android"],
                         free: true
+                    },
+                    {
+                        name: "Lingo Arena",
+                        url: "https://lingo-arena.com/",
+                        level: "A1-C2",
+                        features: ["Level-matched vocabulary and grammar practice", "AI explanation for every question", "Listening, speaking, reading and writing", "Real-time conversation with corrections", "Free plan available"],
+                        free: true
                     }
                 ]
             },
