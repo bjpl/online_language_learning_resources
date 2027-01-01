@@ -56,6 +56,13 @@ const japaneseResources = {
                             features: ['No signup required', 'Pronunciation focus', 'Visual dictionary']
                         },
                         {
+                            name: 'JLPT Read',
+                            url: 'https://jlptread.com/',
+                            free: true,
+                            level: 'JLPT N5-N1',
+                            features: ['No-login graded stories & 6 study tools', 'Toggleable furigana & audio', 'Web, iOS & Android apps']
+                        },
+                        {
                             name: 'Busuu Japanese',
                             url: 'https://www.busuu.com/en/course/learn-japanese-online',
                             free: false,
